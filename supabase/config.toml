@@ -1,0 +1,5 @@
+# Used only if you deploy with the Supabase CLI.
+# The "api" function is called by ERP systems with Tahseel API keys, not with Supabase logins,
+# so Supabase's own JWT check must be off for it.
+[functions.api]
+verify_jwt = false

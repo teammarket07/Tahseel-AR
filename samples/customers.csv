@@ -1,0 +1,4 @@
+﻿name,name_ar,company,contact,contact_ar,email,phone,address,type,terms,credit_limit,discount_pct
+Al Noor Trading,النور للتجارة,Al Noor Trading LLC,Sami Haddad,سامي حداد,accounts@alnoor.example.com,+962 6 555 0200,"Mecca Street, Amman",Wholesale,Net 30,25000,0
+Petra Mini Markets,بقالات البتراء,Petra Mini Markets Co.,Lina Khoury,لينا خوري,finance@petramarkets.example.com,+962 6 555 0211,"Abdali, Amman",Retail,Net 30,12000,0
+Jerash Food Wholesale,جرش لتجارة المواد الغذائية بالجملة,Jerash Food Wholesale Est.,Fadi Odeh,فادي عودة,ap@jerashfood.example.com,+962 2 555 0222,"Jerash",Distributor,Net 45,40000,3
